@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.1](https://github.com/masterpointio/terraform-datadog-users/compare/v1.0.0...v1.0.1) (2026-12-15)
+
+
+### Bug Fixes
+
+* **ci:** run lint and tf-test on pull_request ([#39](https://github.com/masterpointio/terraform-datadog-users/issues/39)) ([7045dc2](https://github.com/masterpointio/terraform-datadog-users/commit/7045dc2998ccdf7023587c82cb62dadccb052c7d))
+
 ## [1.0.0](https://github.com/masterpointio/terraform-datadog-users/compare/v0.2.0...v1.0.0) (2026-05-17)
 
 
